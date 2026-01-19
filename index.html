@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Youssry | IT & Network Professional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --main-bg: #0f172a;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--main-bg);
+            color: var(--text-main);
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--accent);
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        /* Buttons */
+        .btn-group {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary { background: var(--accent); color: var(--main-bg); }
+        .btn-outline { border: 2px solid var(--accent); color: var(--accent); }
+        .btn:hover { transform: scale(1.05); opacity: 0.9; }
+
+        /* Sections */
+        .container { max-width: 1100px; margin: auto; padding: 60px 20px; }
+        .section-title { font-size: 2rem; margin-bottom: 40px; text-align: center; color: var(--accent); }
+
+        /* Grid Layouts */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .card:hover { border-color: var(--accent); transform: translateY(-5px); }
+
+        .icon { font-size: 2rem; color: var(--accent); margin-bottom: 15px; }
+
+        /* Experience Timeline */
+        .timeline-item {
+            border-right: 2px solid var(--accent);
+            padding-right: 20px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+        ul { list-style: none; padding: 0; }
+        li::before { content: "•"; color: var(--accent); margin-left: 10px; }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>محمد يسري إبراهيم</h1>
+        <p style="font-size: 1.5rem; color: var(--text-dim);">متخصص دعم فني وشبكات ومستشار كاميرات مراقبة</p>
+        <div class="btn-group">
+            <a href="cv.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> تحميل السيرة الذاتية</a>
+            <a href="#contact" class="btn btn-outline">تواصل معي</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <section id="skills">
+            <h2 class="section-title">المهارات والخبرات التقنية</h2>
+            <div class="grid">
+                <div class="card">
+                    <i class="fas fa-network-wired icon"></i>
+                    <h3>الشبكات (Networking)</h3>
+                    <p>إدارة الرواتير والسويتشات، LAN، وبروتوكولات CCNA و CCNP.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-tools icon"></i>
+                    <h3>الدعم الفني</h3>
+                    <p>صيانة الـ Hardware، تثبيت الويندوز، وحل مشاكل السوفت وير.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-video icon"></i>
+                    <h3>الأنظمة الأمنية</h3>
+                    <p>تركيب وصيانة أنظمة كاميرات المراقبة (CCTV) وإدارة الشبكات المرتبطة بها .</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" style="margin-top: 80px;">
+            <h2 class="section-title">المسار المهني</h2>
+            
+            <div class="timeline-item">
+                <h3>مهندس دعم فني وشبكات - Smart Technology  </h3>
+                <span style="color: var(--accent);">فبراير 2024 – ديسمبر 2024 | أسيوط  </span>
+                <ul style="margin-top: 15px;">
+                    <li>دعم وصيانة أجهزة الكمبيوتر واللابتوب والشبكات .</li>
+                    <li>تثبيت أنظمة التشغيل والتعريفات وإدارة الطابعات .</li>
+                    <li>العمل كاستشاري لكاميرات المراقبة وتقديم حلول تقنية .</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <h3>فني حاسب آلي - شركة المجد (Al-Magd)  </h3>
+                <span style="color: var(--accent);">سبتمبر 2023 – فبراير 2024 | القاهرة  </span>
+                <ul style="margin-top: 15px;">
+                    <li>صيانة العتاد والبرمجيات وتقديم الدعم الميداني  .</li>
+                    <li>تثبيت وإعداد أنظمة التشغيل والبرمجيات المكتبية .</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education" style="margin-top: 80px;">
+            <h2 class="section-title">التعليم والشهادات</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>المؤهل الدراسي</h3>
+                    <p>بكالوريوس نظم معلومات الأعمال (BIS) - معادل لكلية التجارة.</p>
+                </div>
+                <div class="card">
+                    <h3>الشهادات المعتمدة</h3>
+                    <p>حاصل على شهادات: CCNA, CCNP, ICDL, IC3, MOS.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" style="margin-top: 80px; text-align: center;">
+            <h2 class="section-title">تواصل معي الآن</h2>
+            <div class="card" style="max-width: 600px; margin: auto;">
+                <p><i class="fas fa-phone-alt"></i> +20 1070130342 </p>
+                <p><i class="fas fa-envelope"></i> mohammadyoussryibrahimosman@gmail.com </p>
+                <p><i class="fas fa-map-marker-alt"></i> أسيوط، مصر </p>
+            </div>
+        </section>
+    </div>
+    <footer style="padding: 40px; text-align: center; color: var(--text-dim); border-top: 1px solid #334155;">
+        <p>  Mohamad Youssry Ibrahim Osman © 2026  </p>
+    </footer>
+
+</body>
+</html>
